@@ -1,0 +1,5 @@
+[
+  {"op": "replace", "pages": 1, "find": "2026-06-15", "text": "2026-06-18"},
+  {"op": "replace", "pages": 1, "find": "松林会议室", "text": "竹影会议室"},
+  {"op": "text", "pages": 1, "x": 368, "y": 296, "text": "已更新", "size": 12, "color": "#00796C"}
+]
